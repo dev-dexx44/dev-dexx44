@@ -2,7 +2,7 @@
 
 hi, i'm **dexx** . ✦
 
-> *bot architect & full-stack tinkerer*
+> *less talk, more code*
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1400&color=A78BFA&width=440&lines=%3E%20vetlo.engine%20running%20smoothly;%3E%20shipping%20bots%2C%20apis%20%26%20clean%20uis)](https://vetlobot.site/)
 
